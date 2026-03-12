@@ -1,0 +1,36 @@
+[project]
+name = "procurement-backend"
+version = "0.1.0"
+description = "Minimal procurement backend for document extraction"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+  "openai>=1.0.0",
+  "mistralai>=1.0.0",
+  "google-genai>=1.0.0",
+  "fastapi>=0.111.0",
+  "uvicorn>=0.30.0",
+  "python-multipart>=0.0.9",
+  "pydantic>=2.0.0",
+  "python-dotenv>=1.0.0",
+  "pypdfium2>=4.30.0",
+  "Pillow>=10.0.0",
+  "pytesseract>=0.3.10",
+]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["routes*", "services*"]
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]

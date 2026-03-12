@@ -1,0 +1,36 @@
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+.venv*/
+venv/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Local SQLite data
+*.db
+*.db-shm
+*.db-wal
